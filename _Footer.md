@@ -1,0 +1,1 @@
+[Owner](https://t.me/mr_sukkun)
